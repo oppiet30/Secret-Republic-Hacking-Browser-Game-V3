@@ -13,7 +13,7 @@ concurrency:
 jobs:
   local-tests:
     if: github.repository == 'oppiet30/Secret-Republic-Hacking-Browser-Game-V3' && github.ref == 'refs/heads/master'
-    runs-on: [self-hosted, Linux, x64, secretrepublic]
+    runs-on: [self-hosted, Linux, X64, secretrepublic]
     timeout-minutes: 30
     env:
       TEST_IMAGE: secretrepublic:local-${{ github.run_id }}-${{ github.run_attempt }}
